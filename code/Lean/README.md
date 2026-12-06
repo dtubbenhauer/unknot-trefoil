@@ -18,7 +18,7 @@ bash verify_lean.sh --get-cache --clean
 
 On a system with the pinned dependencies already installed, omit `--get-cache`. To verify only Section 3B and the unified lower-bound endpoint, run `bash verify_section3b.sh`. The larger Section 2 certificates are compiled in shards to control memory use.
 
-The recorded handoff reports are in [`reports/`](reports/): [verification manifest](reports/verification.json), [Section 3A reference audit](reports/section3a-reference-axioms.txt), [Section 3B/unified reference audit](reports/section3b-reference-axioms.txt), and [project theorem/axiom audit](reports/project-theorems-and-axioms.txt). The verified handoff reports a successful build, but **not a clean build**; the [GitHub Actions workflow](../../.github/workflows/lean-section3a-endgame.yml) runs a clean build from the checked-in sources.
+The recorded handoff reports are in [`reports/`](reports/): [verification manifest](reports/verification.json), [Section 3A reference audit](reports/section3a-reference-axioms.txt), [Section 3B/unified reference audit](reports/section3b-reference-axioms.txt), and [project theorem/axiom audit](reports/project-theorems-and-axioms.txt). The recorded handoff passed an incremental build. The command above runs a clean build.
 
 ## Read the proof
 

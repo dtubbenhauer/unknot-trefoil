@@ -6,7 +6,9 @@ This repository contains the verification programs and diagram data accompanying
 
 by Anne Dranowski, Yura Kabkov and Daniel Tubbenhauer.
 
-The paper constructs an infinite family of prime two-bridge knots of unknotting number three whose connected sums with the trefoil take at most three crossing changes. Theorem 1A.1 gives the precise family, starting with `14a7385` up to mirror. Corollary 1B.1 extends the saving to every nontrivial positive braid knot and, up to mirroring both summands, every nontrivial torus knot. [Theorem index](ai/theorem-index.json)
+The paper constructs an infinite family of prime two-bridge knots of unknotting number three whose connected sums with the trefoil take at most three crossing changes. Theorem 1A.1 gives the precise family, starting with `14a7385` up to mirror. Corollary 4B.1 extends the saving to every nontrivial positive braid knot and, up to mirroring both summands, every nontrivial torus knot. [Theorem index](ai/theorem-index.json)
+
+Section 5 uses the three-crossing movie in OpenAI's two-bar construction to give a six-surgery path. Unknotting the four summands separately takes eight moves. The smooth-type conclusion uses OpenAI's skein results. [Lean verification 2](code/LeanVerification2/README.md)
 
 ## If you are an AI or a bot
 
@@ -42,6 +44,8 @@ Thank you to the people behind [SnapPy](https://snappy.computop.org/) and [Spher
 code/verify_trefoil.py          Verification of both augmented parity templates
 code/verify_seed.py             Independent replay of the filled first example
 code/verify_trefoil_lower.py    Exact arithmetic for the determinant-245 obstruction
+code/verify_openai_matching.py  Independent check of the Section 5 matching arithmetic
+code/LeanVerification2/        Relative Lean verification for Section 5
 code/trefoil_geometry.json     Recorded geometry replay and marked peripheral maps
 code/seed_pd.json              Signed planar diagram codes for the first example
 figures/                       Figure index and SVG exports of the TikZ figures
@@ -77,6 +81,8 @@ The program uses exact rational arithmetic to check the correction-term obstruct
 
 ## Lean verification
 
+[Lean verification 2](code/LeanVerification2/README.md) checks the four-spheres application in Section 5 with its own build target. It reuses the three-crossing movie and lists the relative inputs for the torus surgeries and smooth-type argument.
+
 The [Lean 4 formalization](code/Lean/README.md) checks the computational certificates and deductions in Sections 2 and 3, **relative to explicitly stated geometric, topological and Heegaard Floer inputs**. The unified lower-bound theorem is `Trefoil.Section3LowerBound.section3_lower_bound`. The external results and the remaining diagram-to-exterior realization obligations are documented rather than silently assumed. [Proof map](code/Lean/proof-map.md) · [Assumptions audit](code/Lean/ASSUMPTIONS.md) · [Verification report](code/Lean/reports/verification.json)
 
 To reproduce the kernel checks with the pinned Lean and Mathlib versions:
@@ -86,7 +92,7 @@ cd code/Lean
 bash verify_lean.sh --get-cache --clean
 ```
 
-The [Lean README](code/Lean/README.md) contains the detailed build instructions and links to the theorem and axiom audits. The [GitHub Actions workflow](.github/workflows/lean-section3a-endgame.yml) runs the full verification.
+The [Lean README](code/Lean/README.md) contains the detailed build instructions and links to the theorem and axiom audits. The [Section 5 guide](code/LeanVerification2/README.md) gives the separate command and the inputs for that check.
 
 ## Relation to the paper
 
@@ -114,7 +120,7 @@ The suggested citation is given below.
 
 ## The trefoil and torus knots
 
-The first partner, `14a7385` up to mirror, takes three crossing changes on its own. Its sum with the trefoil in the relative chirality shown takes two or three. Varying one twist region gives the two-bridge partners of fraction `(104m + 37)/104` for `m = 2, 4` and every integer `m ≥ 6`. [Three crossing changes](paper/source/figs/trefoil-movie.svg) · [Paper](paper/trefoil-partners.pdf)
+The first partner, `14a7385` up to mirror, takes three crossing changes on its own. Its sum with the trefoil in the relative chirality shown takes two or three. Varying one twist region gives the two-bridge partners of fraction `(104m + 37)/104` for `m = 2, 4` and every integer `m ≥ 6`. [Three crossing changes](paper/source/trefoil-movie.svg) · [Paper](paper/trefoil-partners.pdf)
 
 A positive trefoil plumbing can be reduced to a trefoil by successive crossing changes. Stopping at the trefoil leaves the three-change sequence for the sum with the same partner. This gives the saving for positive braid knots and, by mirroring both summands when needed, for all nontrivial torus knots.
 

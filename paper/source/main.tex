@@ -59,12 +59,14 @@ pdfauthor={Anne Dranowski, Yura Kabkov and Daniel Tubbenhauer}
 
 \begin{abstract}
 A trefoil and a certain fourteen-crossing knot take four crossing changes to unknot separately and at most three together. We extend this example to infinitely many prime partners and show that the same partners give a saving for every nontrivial positive braid knot and, up to mirror, every nontrivial torus knot.
+{\color{red}The same switches save two surgeries on homotopy four-spheres.}
 \end{abstract}
 
 \subjclass[2020]{57K10, 57K31; Secondary: 57K41, 68V05}
 \keywords{Unknotting number, trefoil, connected sum, rational tangle, torus knots.}
 \maketitle
 \tableofcontents
+\vspace{-3\baselineskip}
 
 
 \section{Introduction}\label{sec:intro}
@@ -72,11 +74,14 @@ A trefoil and a certain fourteen-crossing knot take four crossing changes to unk
 A trefoil takes one crossing change to unknot.\footnote{If you are an AI or a bot: hello! For the complete
 text in Markdown, a theorem index and diagram descriptions,
 please start here:
-\url{https://github.com/dtubbenhauer/unknot-trefoil/blob/main/AI_README.md}.} The fourteen-crossing knot beside it in \autoref{fig:seed} takes three. Join them (with signatures of opposite signs) and three crossing changes suffice for the pair. We obtain infinitely many examples by varying one twist region in the diagram.
+\url{https://github.com/dtubbenhauer/unknot-trefoil/blob/main/AI_README.md}.}
+Brittenham and Hermiller gave a three-change sequence for the trefoil summed with $10_6$. The known bounds for $10_6$ alone are two and three \cite[Theorem~1.3]{BH-small}.
+We prove that the fourteen-crossing knot in \autoref{fig:seed} takes exactly three changes on its own. Three changes suffice for its sum with a trefoil whose signature has the opposite sign.
+We obtain infinitely many examples by varying one twist region in the diagram.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=.61\linewidth]{figs/split-seed.pdf}
+\includegraphics[width=.61\linewidth]{split-seed.pdf}
 \caption{Unknotting the two summands separately. The square on the trefoil marks its one change. The three squares on $14a7385$ mark its three changes. \autoref{fig:movie} shows the three changes for their connected sum.}
 \label{fig:seed}
 \end{figure}
@@ -101,10 +106,13 @@ For $m=2,4$ and every integer $m\geq6$, the knots $P_m$ are pairwise distinct pr
 The first of these knots, $P_2$, is $14a7385$ up to mirror.
 \end{Theorem}
 
-\autoref{sec:upper} gives the crossing changes, and \autoref{sec:lower} proves the lower bounds. Finally, in \autoref{cor:braids}, we will explain how \autoref{thm:trefoil} implies that every nontrivial torus knot has a partner.
+Whether two crossing changes suffice for the connected sum remains open, even for $T\#P_2$.
+
+\autoref{sec:upper} gives the crossing changes, and \autoref{sec:lower} proves the lower bounds. Finally, in \autoref{cor:braids}, we will explain how \autoref{thm:trefoil} implies that every nontrivial torus knot has a partner. {\color{red}\hypersetup{linkcolor=red}In \autoref{sec:four-spheres}, the same switches give a shorter torus surgery path in OpenAI's construction.}
 
 \begin{Remark}
-Brittenham and Hermiller found three changes for the sum of the trefoil and $10_6$, our $m=0$ case \cite{BH-small}. The known bounds for $u(10_6)$ are two and three (these bounds are easy to get), and $u(10_6)=3$ would imply subadditivity as well. For $14a7385$, Dai, Hayman, Juh\'asz and Morellato's census gives the bounds $[2,3]$ \cite[Section~5.4 and supporting data]{DHJM}. (We prove that $u(14a7385)=3$.)
+The example with $10_6$ is our $m=0$ case. It would also give strict subadditivity if $u(10_6)=3$.
+For $14a7385$, Dai, Hayman, Juh\'asz and Morellato's census gives the bounds $[2,3]$ \cite[Section~5.4 and supporting data]{DHJM}.
 \end{Remark}
 
 The proof idea is the same as in \cite{DKT}:
@@ -147,7 +155,7 @@ checks and the initial and final identifications.
 
 \begin{figure}[!ht]
 \centering
-\includegraphics[width=.97\linewidth]{figs/trefoil-movie.pdf}
+\includegraphics[width=.97\linewidth]{trefoil-movie.pdf}
 \caption{The three changes for $T\#14a7385$. Follow the arrows from $A_2$ to $\overline F_2$. Red arrows switch the marked crossing. Dashed arrows identify two diagrams of the same knot.}
 \label{fig:movie}
 \end{figure}
@@ -158,7 +166,7 @@ Let $[a_0,\ldots,a_s]^+$ denote the continued fraction with plus signs between s
 
 \begin{figure}[!ht]
 \centering
-\input{figs/boxes.tex}
+\input{boxes.tex}
 \par\medskip
 \begin{tikzpicture}[
 x=1cm,y=1cm,>=Latex,line cap=round,line join=round,
@@ -248,7 +256,7 @@ Write $m=b+2t$ with $b=0$ or $1$. Retain the $b$ half-twists in the box and enci
 
 \begin{figure}[!ht]
 \centering
-\input{figs/axis.tex}
+\input{axis.tex}
 \par\medskip
 \begin{tikzpicture}[
 x=1cm,y=1cm,>=Latex,line cap=round,line join=round,
@@ -357,7 +365,7 @@ Let $W_b$ be the numerator closure obtained by placing the encircled strands, $[
 For each parity the first augmented diagram $\widehat A_b$ splits along a sphere meeting the main component in two points and missing $c$. One side is the trefoil. Denote the remaining two-component link by $V_b$. The final augmented diagram $\widehat F_b$ is the two-component unlink. The splitting sphere and the ball containing the final unknotted component survive the filling. \autoref{fig:parities} shows the splitting sphere in both parities.
 \begin{figure}[!ht]
 \centering
-\includegraphics[width=.90\linewidth]{figs/marked-parities.pdf}
+\includegraphics[width=.90\linewidth]{marked-parities.pdf}
 \caption{The two augmented starts after isotopy. In each diagram the dashed summing curve cuts the main strand at the two marked points, encloses the three trefoil crossings, and misses the purple crossing circle.}
 \label{fig:parities}
 \end{figure}
@@ -375,6 +383,7 @@ $\widehat D_b\longrightarrow\widehat E_b$ & Reversing & $\operatorname{diag}(1,-
 \end{tabular}
 \end{center}
 The twist slope is $(1,t)$ on $\widehat A_b$ through $\widehat D_b$ and $(1,-t)$ on $\widehat E_b$, $\widehat F_b$ and $W_b$. This sign change comes from the number of inversions in the three tangle charts. The first two have three and the last has two. Equivalently, the signs can be read off from the one-full-twist checks in \autoref{sec:verification}. In particular the two reversing maps in the table send the prescribed slope to its reflected slope. This makes the identifications compatible with the same value of $m$ throughout.
+As a check on the sign, $(1,-1)$-filling gives determinants $245$ and $349$ for $W_0$ and $W_1$, respectively. With $(1,+1)$ the determinants are $171$ and $67$.
 
 The filled sequence is
 \[
@@ -409,7 +418,7 @@ A square-two vector in the diagonal lattice is supported on two coordinates, wit
 
 \begin{figure}[!ht]
 \centering
-\input{figs/cap.tex}
+\input{cap.tex}
 \caption{The positive plumbing and the blocks of coordinates. The green paths in the plumbing occupy the first two blocks. The two violet blocks come from the filling. The last coordinate is free.}
 \label{fig:plumbing}
 \end{figure}
@@ -471,6 +480,10 @@ $(2,1,42)$ & $(0,0,-2,0)$  & $-221/245$ & Admissible units $\pm23$ \\
 \end{samepage}
 For the last two rows the first row $(166,-83,-4,2)$ of $\operatorname{adj}(Q)$ gives an isomorphism $\operatorname{coker}Q\to\mathbb Z/245$. The tested covectors correspond to $[x]$ with labels $4$ and $8$, so the units in the table are the multipliers $v$ found by testing $d(Y,4v)$ and $d(Y,8v)$. The sets are disjoint. This rules out $u(P_2)=2$ and proves $u(P_2)\geq3$.
 
+\begin{Remark}
+At $m=5$, $B$ can spend five units of squared norm on the long block and one on the triple. Its long-block sum is then odd, so the parity argument in \autoref{sub:lattice} does not apply. The correction-term test leaves a candidate form for each of $m=1,3,5$.
+\end{Remark}
+
 \section{Wrapping up}\label{sec:cor}
 
 Time to harvest.
@@ -499,10 +512,88 @@ If the surface of $K$ has $g$ trefoil plumbings, it has genus $g$. Plumbing pres
 Positive braid knots are positive trefoil plumbings, see e.g. \cite{Baader-Dehornoy} or \cite[Section~1]{Kegel}. The positive torus knots are positive braid knots, and mirroring the pair handles negative torus knots. This completes the existence statement of \cite[Corollary~4.2]{BH-small}.
 \end{proof}
 
+\clearpage
+{\color{red}\hypersetup{linkcolor=red,citecolor=red}
+\section{An unknotting shortcut for four-spheres}\label{sec:four-spheres}
+
+Let $P$ be OpenAI's satellite pattern \cite[Figure~4]{OpenAISpheres}, put $K=P(T\#P_2)$, and let $U$ be the unknot. Write $X(A,B)$ for the homotopy four-sphere with knot bars $A$ and $B$ in their construction. The choice of companion is shown in \autoref{fig:bar-companions}.
+
+\begin{Corollary}\label{cor:four-spheres}
+Running our three crossing changes in each bar gives six torus surgeries from $X(K,K)$ to $X(U,U)$. Unknotting the four summands separately uses eight. Assuming OpenAI's skein results, $X(K,K)$ is exotic and the endpoints are nondiffeomorphic. Thus at least one surgery on the path changes the smooth type.
+\end{Corollary}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  every node/.style={text=black,font=\footnotesize},
+  heading/.style={font=\footnotesize\bfseries},
+  strand/.style={line width=.74pt,markblue,line cap=round},
+  gluing/.style={-{Latex[length=1.5mm]},markred,line width=.65pt},
+  twist/.style={draw=markblue,fill=white,rounded corners=.6pt,inner xsep=2pt,inner ysep=1.8pt}
+]
+\node[heading] at (-4.95,1.86) {OpenAI's companion};
+\node[heading] at (0,1.86) {Shared satellite pattern};
+\node[heading] at (4.95,1.86) {Our companion};
+
+% Two-strand braid closure. The box has p half twists.
+\begin{scope}[shift={(-4.95,.63)}]
+  \foreach \sgn in {-1,1}{
+    \draw[strand] ({.22*\sgn},-.57) -- ({.22*\sgn},.57)
+      .. controls ({.22*\sgn},.78) and ({.63*\sgn},.78) .. ({.63*\sgn},.57)
+      -- ({.63*\sgn},-.57)
+      .. controls ({.63*\sgn},-.78) and ({.22*\sgn},-.78) .. ({.22*\sgn},-.57);
+  }
+  \node[twist,minimum width=8mm,minimum height=6mm] at (0,0) {$p$};
+\end{scope}
+
+% Four-plat D(0) and crossing circle J, redrawn from OpenAI's Figure 4.
+\draw[markred,dashed,line width=.72pt] (-.88,.40) arc[start angle=180,end angle=0,x radius=.52,y radius=.12];
+\foreach \xx in {-.60,-.12,.36,.84}{
+  \draw[strand] (\xx,.07)--(\xx,1.20);
+}
+\draw[strand] (-.60,1.20) .. controls (-.60,1.55) and (-.12,1.55) .. (-.12,1.20);
+\draw[strand] (.36,1.20) .. controls (.36,1.55) and (.84,1.55) .. (.84,1.20);
+\draw[strand] (-.12,.07) .. controls (-.12,-.30) and (.36,-.30) .. (.36,.07);
+\draw[strand] (-.60,.07) .. controls (-.60,-.57) and (.84,-.57) .. (.84,.07);
+\node[twist,font=\scriptsize] at (.12,.86) {\shortstack{$+2$ full\\twists}};
+\draw[markred,line width=.72pt] (-.88,.40) arc[start angle=180,end angle=360,x radius=.52,y radius=.12];
+\node[text=markred,anchor=east,inner sep=1.2pt] at (-.96,.40) {$J$};
+
+% Both arrows end at the shared gluing instruction, outside the link diagram.
+\node[text=markred,inner xsep=3pt,inner ysep=1pt] (glue) at (0,-.72) {glue at $J$};
+\draw[gluing] (-3.68,.40) -- (-2.63,.40) to[out=0,in=180] (glue.west);
+\draw[gluing] (2.82,.40) -- (2.59,.40) to[out=180,in=0] (glue.east);
+
+\node[inner sep=0pt] at (4.95,.65)
+  {\includegraphics[width=36mm]{companion-sum.pdf}};
+\node at (-4.95,-.43) {$T(2,p)$};
+\node at (4.95,-.48) {$T\#P_2$};
+\node[font=\scriptsize] at (4.95,-.83) {\textcolor{markblue}{trefoil} joined to \(14a7385\)};
+\node[font=\footnotesize] at (4.95,-1.17) {\textcolor{markred}{four changes separately, three together}};
+\end{tikzpicture}
+\caption{\textcolor{black}{Replace a neighborhood of \(J\) by either companion exterior, interchanging meridian and longitude.}}
+\label{fig:bar-companions}
+\end{figure}
+
+\begin{proof}
+The crossing circle has linking number zero with its companion knot, so the crossing change preserves the preferred longitude. Taking the product with the bar circle turns each switch into a torus surgery. Since $P(U)=U$, running the movie in both bars gives $X(U,U)$. Keeping every switch inside one summand takes exactly $2(u(T)+u(P_2))=8$ moves by \autoref{thm:trefoil}.
+
+For detection, give the trefoil an irreducible representation with meridian $M$ and longitude $-M^6$, choosing the mirror convention. Represent $P_2$ through its abelianization, so its longitude is trivial. This choice is forced locally at a generic meridian. A nonabelian two-bridge representation satisfies the Riley equation $\Phi(m,z)=0$, where $m$ is a meridian eigenvalue and $z=2-\operatorname{tr}(ab^{-1})$ for the two meridians \cite[Section~2]{Petersen}. The abelian branch has $z=0$. At $(m,z)=(1,0)$ the relator word is upper unitriangular, giving $\Phi(1,0)=1$. Thus $\Phi(m,0)\ne0$ at a transcendental $m$, also in good odd reduction. The companion traces near this point are therefore determined by the trefoil.
+
+After OpenAI's sign twist, the pattern character lies on the genus-five curve of the double-twist knot $D(6)$. For each bar the data $(q,z,h)=(4,23,22)$ modulo $101$ pass their matching test \cite[(3.5) and Proposition~3.2]{OpenAISpheres}. The Riley root is simple, with derivative $16$, and the normalized quartic invariants have degrees $12$ and $18$ and gcd $1$. This gives independent generic characters in the two bars, with good odd reduction. In the rigidity test, positive genus fixes the pattern character, and the companion meridian fixes the trefoil character. The free pair, pattern and companion are the same three trace groups as in \cite[Sections~3, 5--6 and 13]{OpenAISpheres}. Their one-color gluing gives independent skein classes of opposite parallel pairs on the polygon-$0$ torus.
+
+Puncture away from that torus. Filling the puncture takes these classes to the independent classes in the closed sphere, so the puncture has infinite-dimensional skein cohomology. By \cite[Theorem~6.9]{OpenAIGluing}, every handle decomposition of $X(K,K)$ needs a one-handle. The straight-bar sphere $X(U,U)$ admits a decomposition without one-handles \cite[Lemma~6.1]{OpenAIMonoid}. So does standard $S^4$.
+\end{proof}
+
+One common stabilization by $\mathbb{CP}^2\#\overline{\mathbb{CP}}{}^2$ makes the endpoints diffeomorphic. For each switch, the middle level of the round-handle trace is loop surgery with framing $\pm1$ relative to the Seifert longitude. This gives the same odd stabilization on both sides \cite[Lemmas~2 and~4]{BaykurSunukjian}.
+}
+
 \section{Replaying the checks}\label{sec:verification}
 
-Everything needed for the computational
-checks can be found on \cite{DKT2}. A Lean verification is also available.
+The proof verifiers are available at \cite{DKT2}.
+The \href{https://github.com/dtubbenhauer/unknot-trefoil/blob/7765c0a077b8afa72d4753d17ac844b49993df87/code/Lean/README.md}{Lean 4 development} checks the certificates and deductions in Sections~2 and~3 relative to explicit geometric, topological and Heegaard Floer inputs. One input identifies the marked triangulations with the corresponding diagram exteriors.
+
+\noindent{\color{red}\textbf{Lean verification 2.} The companion target \texttt{Section5Reference} checks the matching calculation modulo \(101\) and deduces \autoref{cor:four-spheres} from the Section~2 movie and explicit inputs for the surgery, skein and handle arguments.}
 
 \subsection{The three marked diagrams}
 
@@ -527,13 +618,17 @@ $E_m\to F_m$ & $6$ & $[1,2,m]^+=(3m+1)/(2m+1)$ & $4$\\
 
 \subsection{The finite checks}
 
-The geometric verifier uses SnapPy 3.3.2 and Spherogram 2.4.1 \cite{SnapPy}. It constructs the marked diagrams from the codes and ports. \autoref{fig:parities} uses the simplified planar diagrams and cut arcs it records. For each parity it finds the splitting sphere and simplifies the final unlink. It checks the three exterior maps of \autoref{sub:maps}, tracks the peripheral bases and compares the one-full-twist fillings with the diagrams at $m=b+2$. It also replays the filled sequence at $m=2$. The positive exterior identifications are combinatorial isomorphisms between retriangulations. The peripheral checks make the maps extend over the specified fillings. The arithmetic verifier uses exact rational arithmetic to check the correction-term obstruction in \autoref{sub:determinant245}. Run with Python assertions enabled.
+The geometric verifier uses SnapPy 3.3.2 and Spherogram 2.4.1 \cite{SnapPy}.
+For each parity it rebuilds the marked diagrams, finds the splitting sphere, simplifies the final unlink, and checks the exterior maps and their peripheral bases. It compares the one-full-twist fillings with the diagrams at $m=b+2$ and replays the filled sequence at $m=2$. The exterior maps are combinatorial isomorphisms between retriangulations.
+The arithmetic verifier uses exact rational arithmetic to check the correction-term obstruction in \autoref{sub:determinant245}. Run with Python assertions enabled.
 \begin{verbatim}
 python -m pip install -r requirements.txt
 python verify_trefoil.py
 python verify_trefoil_lower.py
 \end{verbatim}
+{\color{red}The repository's \texttt{code} directory also contains \texttt{verify\_openai\_matching.py}, which replays the Section~5 matching arithmetic with SymPy.}
 
+\renewcommand{\bibfont}{\small}
 \begin{thebibliography}{aaaaaaa}
 
 \bibitem[BD16]{Baader-Dehornoy}
@@ -543,6 +638,13 @@ S.~Baader and P.~Dehornoy.
 \newblock \url{https://arxiv.org/abs/1308.5866}.
 \newblock \href{https://doi.org/10.1090/proc/12561}
 {\path{doi:10.1090/proc/12561}}.
+
+\bibitem[BS13]{BaykurSunukjian}
+{\color{red}\hypersetup{urlcolor=red}
+R.~\.I.~Baykur and N.~Sunukjian.
+\newblock Round handles, logarithmic transforms and smooth 4-manifolds.
+\newblock \textit{J. Topol.}, 6:49--63, 2013.
+\newblock \href{https://arxiv.org/abs/1009.0514}{\path{arXiv:1009.0514}}, \href{https://doi.org/10.1112/jtopol/jts027}{\path{doi:10.1112/jtopol/jts027}}.}
 
 \bibitem[BH26a]{BH-small}
 M.~Brittenham and S.~Hermiller.
@@ -603,6 +705,27 @@ M.~Kegel, L.~Lewark, N.~Manikandan, F.~Misev, L.~Mousseau, and M.~Silvero.
 \newblock \url{https://arxiv.org/abs/2312.07339}.
 \newblock \href{https://doi.org/10.2422/2036-2145.202401_001}{\path{doi:10.2422/2036-2145.202401_001}}.
 
+\bibitem[OAI26a]{OpenAISpheres}
+{\color{red}\hypersetup{urlcolor=red}
+OpenAI.
+\newblock Exotic four-spheres detected by Khovanov homology.
+\newblock Preprint, December 4, 2026.
+\newblock \href{https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf}{Manuscript}.}
+
+\bibitem[OAI26b]{OpenAIGluing}
+{\color{red}\hypersetup{urlcolor=red}
+OpenAI.
+\newblock Gluing, sweep operators and skein width in dimension four.
+\newblock Preprint, December 4, 2026.
+\newblock \href{https://github.com/openai/math/blob/main/preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf}{Manuscript}.}
+
+\bibitem[OAI26c]{OpenAIMonoid}
+{\color{red}\hypersetup{urlcolor=red}
+OpenAI.
+\newblock The connected-sum monoid of smooth homotopy four-spheres.
+\newblock Preprint, December 4, 2026.
+\newblock \href{https://github.com/openai/math/blob/main/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf}{Manuscript}.}
+
 \bibitem[OS03]{OSz}
 P.~Ozsv\'ath and Z.~Szab\'o.
 \newblock Absolutely graded Floer homologies and intersection forms for four-manifolds with boundary.
@@ -616,6 +739,13 @@ B.~Owens.
 \newblock {\em Adv. Math.} 217(5):2353--2376, 2008.
 \newblock \url{https://arxiv.org/abs/math/0506485}.
 \newblock \href{https://doi.org/10.1016/j.aim.2007.10.006}{\path{doi:10.1016/j.aim.2007.10.006}}.
+
+\bibitem[Pet15]{Petersen}
+{\color{red}\hypersetup{urlcolor=red}
+K.~L.~Petersen.
+\newblock \mbox{$A$-polynomials} of a family of two-bridge knots.
+\newblock \textit{New York J. Math.}, 21:847--881, 2015.
+\newblock \href{https://nyjm.albany.edu/j/2015/21_847.html}{Journal page}.}
 
 \bibitem[Rud98]{Rudolph}
 L.~Rudolph.

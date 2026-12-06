@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite it using the metadata below."
 type: software
-title: "Companion to Unknotting the trefoil with a partner"
+title: "Companion to Unknotting number is strictly subadditive for the trefoil"
 authors:
   - family-names: Dranowski
     given-names: Anne

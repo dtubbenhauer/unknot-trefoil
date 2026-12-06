@@ -1,0 +1,51 @@
+Lean v4.22.0-rc2
+Mathlib 49af9b7fd7e19db08a946b5bd08d1a5bc39dfd3d
+Command (from code/LeanVerification2): python3 verify_section5.py
+Built from clean project sources using the pinned dependency cache.
+
+Build completed successfully.
+Build completed successfully.
+Build completed successfully.
+Build completed successfully.
+Build completed successfully.
+Build completed successfully.
+Build completed successfully.
+Build completed successfully.
+Build completed successfully.
+Build completed successfully.
+✔ [409/409] Built Trefoil.Section2DiagramDomainDataEven
+Build completed successfully.
+✔ [411/411] Built Trefoil.Section2DiagramDomainDataOdd
+Build completed successfully.
+✔ [413/413] Built Trefoil.Section2DiagramDomainDataSeed
+Build completed successfully.
+✔ [1552/1556] Built Trefoil.Section2DiagramDomainData
+✔ [1553/1556] Built Trefoil.Section2Certificate
+✔ [1554/1556] Built Section5.Certificate
+ℹ [1555/1556] Built Section5.Audit
+info: Section5/Audit.lean:4:0: 'Trefoil.Section5.checked_companion_movie' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Section5/Audit.lean:5:0: 'Trefoil.Section5.partner_lower_from_section3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Section5/Audit.lean:6:0: 'Trefoil.Section5.six_surgeries' depends on axioms: [propext]
+info: Section5/Audit.lean:7:0: 'Trefoil.Section5.factorwise_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Section5/Audit.lean:8:0: 'Trefoil.Section5.infinite_puncture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Section5/Audit.lean:9:0: 'Trefoil.Section5.changing_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Section5/Audit.lean:10:0: 'Trefoil.Section5.common_odd_stabilization' does not depend on any axioms
+info: Section5/Audit.lean:11:0: 'Trefoil.Section5.section5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Section5/Audit.lean:12:0: 'Trefoil.Section5Matching.section5_riley_positive' depends on axioms: [propext]
+info: Section5/Audit.lean:13:0: 'Trefoil.Section5Matching.section5_matching_positive' depends on axioms: [propext]
+info: Section5/Audit.lean:14:0: 'Trefoil.Section5Matching.section5_riley_negative' depends on axioms: [propext]
+info: Section5/Audit.lean:15:0: 'Trefoil.Section5Matching.section5_matching_negative' depends on axioms: [propext]
+Build completed successfully.
+'Trefoil.Section5.checked_companion_movie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.Section5.partner_lower_from_section3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.Section5.six_surgeries' depends on axioms: [propext]
+'Trefoil.Section5.factorwise_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.Section5.infinite_puncture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.Section5.changing_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.Section5.common_odd_stabilization' does not depend on any axioms
+'Trefoil.Section5.section5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Trefoil.Section5Matching.section5_riley_positive' depends on axioms: [propext]
+'Trefoil.Section5Matching.section5_matching_positive' depends on axioms: [propext]
+'Trefoil.Section5Matching.section5_riley_negative' depends on axioms: [propext]
+'Trefoil.Section5Matching.section5_matching_negative' depends on axioms: [propext]
+Checked 12 Section 5 axiom reports.

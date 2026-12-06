@@ -1,0 +1,12 @@
+name = "trefoil_section5"
+version = "0.1.0"
+defaultTargets = ["Section5Reference"]
+moreLeanArgs = ["-j", "1"]
+
+[[require]]
+name = "trefoil_audit"
+path = "../Lean"
+
+[[lean_lib]]
+name = "Section5Reference"
+roots = ["Section5.Topology", "Section5.Certificate", "Section5.Matching", "Section5.Audit"]

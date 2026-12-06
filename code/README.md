@@ -19,18 +19,29 @@ python verify_trefoil_lower.py
 
 [seed_pd.json](seed_pd.json) contains the signed planar diagram codes for the six panels of the crossing-change sequence.
 
+## Check the Section 5 matching calculation
+
+The finite matching arithmetic can also be checked with [verify_openai_matching.py](verify_openai_matching.py). Run from this directory.
+
+```sh
+python -m pip install sympy
+python verify_openai_matching.py
+```
+
+[Lean verification 2](LeanVerification2/README.md) uses the three-crossing certificate and explicit inputs for the four-dimensional argument.
+
 ## Regenerate the vector drawings
 
-The three knot drawings have editable SVGs and compiled PDFs in [paper/source/figs](../paper/source/figs). The other three figures have TikZ sources there. To regenerate the six-panel crossing sequence and the two augmented starts, install Inkscape and, in the same Python environment as above, Shapely. Run from this directory:
+The three knot drawings have editable SVGs and compiled PDFs in [paper/source](../paper/source). Figures 3, 4 and 6 have TikZ sources there. Figure 7 combines TikZ in the manuscript with the [companion knot SVG](../paper/source/companion-sum.svg). To regenerate the six-panel crossing sequence and the two augmented starts, install Inkscape and, in the same Python environment as above, Shapely. Run from this directory:
 
 ```sh
 python -m pip install shapely
-python ../paper/source/figs/make_movie.py seed_pd.json ../paper/source/figs
-python ../paper/source/figs/draw_parities.py trefoil_geometry.json ../paper/source/figs/marked-parities
+python ../paper/source/make_movie.py seed_pd.json ../paper/source
+python ../paper/source/draw_parities.py trefoil_geometry.json ../paper/source/marked-parities
 ```
 
 The orthogonal layout of the two augmented starts can vary between runs. The included SVG and PDF preserve the layout printed in the manuscript. To export the editable drawing of the summands separately:
 
 ```sh
-inkscape ../paper/source/figs/split-seed.svg --export-text-to-path --export-filename=../paper/source/figs/split-seed.pdf
+inkscape ../paper/source/split-seed.svg --export-text-to-path --export-filename=../paper/source/split-seed.pdf
 ```
